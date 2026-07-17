@@ -1,10 +1,32 @@
+# StyleStream specific ignores
 *.ckpt
 *.pt
-__pycache__/
-*.pyc
-wandb
-.cache
-.vscode/
 *converted.wav
 *converted_*.wav
 *target_spkrs.tar
+
+# Python / Virtual Environments
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+.venv/
+venv*/
+pip-log.txt
+pip-delete-this-directory.txt
+.env
+
+# Cache / Logs / ML Tools
+wandb/
+.cache/
+logs/
+*.log
+
+# OS / IDE
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
